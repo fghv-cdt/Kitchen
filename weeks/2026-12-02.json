@@ -1,0 +1,268 @@
+{
+  "week": "Week of Wednesday 2 December 2026",
+  "note": "3 evening meals for 6 evenings and 3 lunch soups for 6 lunches. Make each soup the evening before its first lunch. Freeze the second day's soup straight away and move it to the fridge the night before.",
+  "chicken": "Roast 1 whole chicken (about 1.5kg) on Tuesday 1 Dec: oven 200°C (180°C fan) for about 80 minutes, or air fryer at 180°C for 30 minutes breast-down then 25 minutes breast-up, until the juices run clear (75°C in the thickest part). Rest 10 minutes, strip the meat, discard the skin. Pierre-Guy stirs 40g into each hot bowl of soup (best in the lentil and chickpea soups). Fridge up to 3 days; freeze the rest in 40g bags for later weeks.",
+  "recipes": [
+    {
+      "slug": "miso-ginger-salmon-mangetout",
+      "name": "Miso-ginger salmon with mangetout, spinach and brown rice",
+      "type": "Evening meal",
+      "days": "Wed 2 and Thu 3 Dec",
+      "cuisine": "Japanese",
+      "diet": ["GlutenFreeDiet", "LowLactoseDiet"],
+      "prep": 3,
+      "cook": 12,
+      "total": 25,
+      "timeNote": "15 min breakdown plus 10 min buffer",
+      "equipment": ["Large frying pan", "Microwave (or a second pan) for the rice pouches"],
+      "ingredients": [
+        "4 skin-on salmon fillets (about 520g in total)",
+        "2 tbsp white miso paste (gluten-free, rice-based)",
+        "1 tbsp tamari (gluten-free)",
+        "1 tbsp rice vinegar",
+        "20g fresh ginger",
+        "1 tbsp rapeseed oil",
+        "400g mangetout",
+        "240g spinach",
+        "2 × 250g wholegrain brown rice pouches (gluten-free)",
+        "1 tbsp sesame seeds"
+      ],
+      "steps": [
+        {"name": "Make the glaze", "text": "Grate the ginger and mix it with the miso, tamari and rice vinegar in a small bowl. Heat the oil in the large frying pan over a medium-high heat. This takes about 3 minutes.", "min": 3},
+        {"name": "Sear the salmon", "text": "Lay the fillets skin-side down in the hot pan and cook without moving them for 5 minutes, until the skin is crisp.", "min": 5},
+        {"name": "Add the mangetout", "text": "Flip the salmon and scatter the mangetout around it. Cook for 3 minutes. Meanwhile, microwave the rice pouches for 2 minutes.", "min": 3},
+        {"name": "Glaze and wilt", "text": "Spoon the miso glaze over the salmon, add the spinach and cook for 2 minutes, turning the greens, until the spinach has wilted and the glaze is sticky.", "min": 2},
+        {"name": "Plate", "text": "Plate the rice, the greens and the salmon, then scatter over the sesame seeds. Set the second-day portions aside to cool straight away. This takes 2 minutes.", "min": 2}
+      ],
+      "portions": [
+        "Pierre-Guy: about 420g cooked (the larger fillet, 150g rice, 150g greens)",
+        "Mariska: about 320g cooked (1 fillet, 100g rice, 110g greens)"
+      ],
+      "storage": "Cool within 1 hour, refrigerate and eat within 24 hours. Thursday: eat the salmon cold flaked over the rice, or reheat everything covered in the microwave until piping hot. Rice is reheated once only.",
+      "nutrition": {"kcal": 680, "carbs": 56, "fibre": 8, "protein": 38, "satfat": 4.5}
+    },
+    {
+      "slug": "thai-green-cod-curry",
+      "name": "Chilli-free Thai green-style cod curry with green beans, courgette and brown rice",
+      "type": "Evening meal",
+      "days": "Fri 4 and Sat 5 Dec",
+      "cuisine": "Thai",
+      "diet": ["GlutenFreeDiet", "LowLactoseDiet"],
+      "flag": "31 to 40 min. Defrost the cod in the fridge overnight on Thursday.",
+      "prep": 9,
+      "cook": 18,
+      "total": 37,
+      "timeNote": "27 min breakdown plus 10 min buffer",
+      "equipment": ["Blender", "Large deep pan or wok", "Microwave (or a second pan) for the rice pouches"],
+      "ingredients": [
+        "520g frozen skinless cod fillets, defrosted",
+        "2 lemongrass stalks",
+        "30g fresh ginger",
+        "4 garlic cloves",
+        "30g fresh coriander (stalks and leaves)",
+        "1 lime",
+        "1 tsp ground cumin",
+        "1 tsp ground coriander",
+        "½ tsp ground turmeric",
+        "1 tbsp rapeseed oil",
+        "400ml tin light coconut milk",
+        "300ml low-salt vegetable stock (gluten-free)",
+        "1 tbsp tamari (gluten-free)",
+        "300g green beans",
+        "2 courgettes",
+        "150g spinach",
+        "2 × 250g wholegrain brown rice pouches (gluten-free)",
+        "40g unsalted cashews"
+      ],
+      "steps": [
+        {"name": "Blend the paste", "text": "Trim and roughly chop the lemongrass, peel and roughly chop the ginger, peel the garlic, and take the stalks off the coriander. Put them in the blender with the lime zest, cumin, ground coriander, turmeric, oil and 3 tbsp of the coconut milk, and blend to a paste. This takes about 7 minutes.", "min": 7},
+        {"name": "Fry the paste", "text": "Fry the paste in the deep pan over a medium heat for 2 minutes, stirring, until fragrant.", "min": 2},
+        {"name": "Build the sauce", "text": "Add the rest of the coconut milk, the stock and the tamari and bring to a simmer. This takes about 5 minutes, and you trim the green beans and cut the courgettes into chunks while it heats.", "min": 5},
+        {"name": "Simmer the veg", "text": "Add the green beans and courgettes and simmer for 4 minutes. Meanwhile, cut the cod into 4cm chunks.", "min": 4},
+        {"name": "Poach the cod", "text": "Lower the cod into the sauce and simmer gently for 5 minutes, without stirring hard, until it flakes. Meanwhile, microwave the rice pouches for 2 minutes.", "min": 5},
+        {"name": "Finish", "text": "Stir in the spinach and the lime juice for 1 minute until the spinach wilts. Chop the coriander leaves.", "min": 2},
+        {"name": "Plate", "text": "Serve the curry over the rice, scattered with the coriander leaves and cashews. Set the second-day portions aside to cool straight away. This takes 2 minutes.", "min": 2}
+      ],
+      "portions": [
+        "Pierre-Guy: about 720g cooked (570g curry, 150g rice)",
+        "Mariska: about 480g cooked (380g curry, 100g rice)"
+      ],
+      "storage": "Cool within 1 hour, refrigerate and eat within 24 hours. Saturday: reheat the curry gently in a pan, stirring carefully so the cod stays in pieces, until piping hot. Reheat the rice once only. Add the cashews after reheating.",
+      "nutrition": {"kcal": 630, "carbs": 60, "fibre": 10, "protein": 38, "satfat": 8.5}
+    },
+    {
+      "slug": "leek-mushroom-butter-bean-gratin",
+      "name": "Leek, mushroom and butter bean gratin with a Comté, walnut and oat crumb",
+      "type": "Evening meal",
+      "days": "Sun 6 and Mon 7 Dec",
+      "cuisine": "French",
+      "diet": ["VegetarianDiet", "GlutenFreeDiet", "LowLactoseDiet"],
+      "flag": "31 to 40 min. This is the week's only bean recipe.",
+      "prep": 4,
+      "cook": 22,
+      "total": 36,
+      "timeNote": "26 min breakdown plus 10 min buffer",
+      "equipment": ["Large ovenproof frying pan or shallow casserole (or a frying pan and a baking dish)", "Grill"],
+      "ingredients": [
+        "2 large leeks (about 500g)",
+        "400g chestnut mushrooms",
+        "3 garlic cloves",
+        "1 tbsp rapeseed oil",
+        "3 × 400g tins butter beans, drained and rinsed",
+        "1 tsp dried thyme",
+        "1 tbsp Dijon mustard (gluten-free)",
+        "200ml low-salt vegetable stock (gluten-free)",
+        "150g spinach",
+        "200g lactose-free Greek-style yoghurt",
+        "120g Comté",
+        "30g walnuts",
+        "40g oats",
+        "Black pepper"
+      ],
+      "steps": [
+        {"name": "Prep the leeks", "text": "Turn the grill on to high. Trim the leeks, halve them lengthways, rinse out any grit and slice them 1cm thick. This takes 4 minutes.", "min": 4},
+        {"name": "Soften leeks and mushrooms", "text": "Fry the leeks in the oil over a medium heat for 8 minutes. While they cook, halve the mushrooms and slice the garlic. Add the mushrooms after 3 minutes and the garlic for the last minute.", "min": 8},
+        {"name": "Add the beans", "text": "Stir in the butter beans, thyme, Dijon and stock and simmer for 4 minutes, then stir in the spinach to wilt. Meanwhile, grate the Comté and mix half of it with the broken walnuts and the oats.", "min": 4},
+        {"name": "Add the yoghurt", "text": "Take the pan off the heat and stir in the yoghurt and the other half of the Comté with plenty of black pepper. If your pan isn't ovenproof, tip everything into a baking dish now. This takes 2 minutes.", "min": 2},
+        {"name": "Grill the crumb", "text": "Scatter the Comté, walnut and oat crumb over the top and grill for 5 minutes, until golden and bubbling.", "min": 5},
+        {"name": "Rest and plate", "text": "Rest for 2 minutes, then portion it. Set the second-day portions aside to cool straight away. This takes 3 minutes.", "min": 3}
+      ],
+      "portions": [
+        "Pierre-Guy: about 570g cooked",
+        "Mariska: about 380g cooked"
+      ],
+      "storage": "Cool within 1 hour, refrigerate and eat within 24 hours. Monday: reheat covered in the oven at 180°C (160°C fan) for 20 minutes, or in the microwave, until piping hot. The crumb softens a little.",
+      "nutrition": {"kcal": 645, "carbs": 48, "fibre": 18, "protein": 38, "satfat": 11}
+    },
+    {
+      "slug": "pea-edamame-mint-soup-feta",
+      "name": "Pea, edamame and mint soup with feta and pumpkin seeds",
+      "type": "Lunch soup",
+      "days": "Wed 2 and Thu 3 Dec (make Tue 1 Dec)",
+      "cuisine": "British",
+      "diet": ["VegetarianDiet", "GlutenFreeDiet", "LowLactoseDiet"],
+      "prep": 3,
+      "cook": 12,
+      "total": 25,
+      "timeNote": "15 min breakdown plus 10 min buffer",
+      "equipment": ["Kettle", "Large saucepan", "Blender"],
+      "ingredients": [
+        "1.2 litres low-salt vegetable stock (gluten-free), made with boiling water",
+        "600g frozen peas",
+        "400g frozen edamame (soya) beans",
+        "2 garlic cloves",
+        "100g spinach",
+        "15g fresh mint",
+        "1 lemon",
+        "150g feta",
+        "40g pumpkin seeds",
+        "Black pepper"
+      ],
+      "steps": [
+        {"name": "Stock and garlic", "text": "Boil the kettle and make up 1.2 litres of stock in the saucepan. Peel and slice the garlic while the kettle boils. This takes 3 minutes.", "min": 3},
+        {"name": "Everything in the pot", "text": "Add the frozen peas, edamame and garlic to the stock and bring back to the boil over a high heat. This takes about 3 minutes.", "min": 3},
+        {"name": "Simmer", "text": "Simmer for 4 minutes. Meanwhile, pick the mint leaves.", "min": 4},
+        {"name": "Wilt the greens", "text": "Stir in the spinach and mint and cook for 1 minute, until the spinach wilts.", "min": 1},
+        {"name": "Blend", "text": "Blend until smooth, in batches with the blender lid vented, for about 3 minutes. Stir in the lemon juice and season with black pepper.", "min": 3},
+        {"name": "Portion", "text": "Divide into 4 portions. Put the crumbled feta and the pumpkin seeds in separate small pots. This takes 1 minute.", "min": 1}
+      ],
+      "portions": [
+        "Pierre-Guy: about 660g soup, 45g feta, 12g pumpkin seeds",
+        "Mariska: about 440g soup, 30g feta, 8g pumpkin seeds"
+      ],
+      "packing": "Fill a flask with boiling water for 5 minutes, empty it, then add the soup reheated until piping hot. Feta and seeds go in a separate pot to sprinkle on at lunch.",
+      "storage": "Cool within 1 hour. Wednesday's portions go in the fridge. Freeze Thursday's straight away and move them to the fridge on Wednesday night. Reheat until piping hot.",
+      "nutrition": {"kcal": 500, "carbs": 22, "fibre": 18, "protein": 35, "satfat": 8},
+      "nutritionNote": "Pierre-Guy's portion before the chicken"
+    },
+    {
+      "slug": "turkish-red-lentil-carrot-soup",
+      "name": "Turkish red lentil and carrot soup with cumin, lemon and a yoghurt swirl",
+      "type": "Lunch soup",
+      "days": "Fri 4 and Sat 5 Dec (make Thu 3 Dec)",
+      "cuisine": "Turkish",
+      "diet": ["VegetarianDiet", "GlutenFreeDiet", "LowLactoseDiet"],
+      "flag": "31 to 40 min, but only about 10 minutes of it is hands-on.",
+      "prep": 5,
+      "cook": 23,
+      "total": 38,
+      "timeNote": "28 min breakdown plus 10 min buffer",
+      "equipment": ["Kettle", "Large saucepan", "Blender"],
+      "ingredients": [
+        "300g red split lentils",
+        "3 large carrots (about 450g)",
+        "3 garlic cloves",
+        "1 tbsp rapeseed oil",
+        "2 tsp ground cumin",
+        "1 tsp sweet smoked paprika",
+        "½ tsp ground turmeric",
+        "1 tbsp tomato purée",
+        "1.2 litres low-salt vegetable stock (gluten-free), made with boiling water",
+        "1 lemon",
+        "1 tsp dried mint",
+        "200g lactose-free Greek-style yoghurt",
+        "40g pumpkin seeds",
+        "Black pepper"
+      ],
+      "steps": [
+        {"name": "Prep", "text": "Boil the kettle and make up the stock. Peel the carrots and cut them into 2cm chunks, crush the garlic cloves with the flat of a knife, and rinse the lentils in a sieve. This takes 5 minutes.", "min": 5},
+        {"name": "Fry the spices", "text": "Heat the oil in the saucepan and fry the garlic, cumin, paprika, turmeric and tomato purée for 1 minute.", "min": 1},
+        {"name": "Everything in the pot", "text": "Add the carrots, lentils and stock and bring to the boil. This takes about 2 minutes.", "min": 2},
+        {"name": "Simmer", "text": "Simmer for 15 minutes, stirring now and then and skimming off any foam, until the lentils have collapsed and the carrots are soft.", "min": 15},
+        {"name": "Blend", "text": "Blend until smooth, in batches with the blender lid vented, for about 3 minutes.", "min": 3},
+        {"name": "Finish and portion", "text": "Stir in the juice of the lemon and season with black pepper. Divide into 4 portions. Mix the dried mint into the yoghurt and pot it up with the pumpkin seeds. This takes 2 minutes.", "min": 2}
+      ],
+      "portions": [
+        "Pierre-Guy: about 690g soup, 60g mint yoghurt, 12g pumpkin seeds",
+        "Mariska: about 460g soup, 40g mint yoghurt, 8g pumpkin seeds"
+      ],
+      "packing": "Preheat the flask with boiling water, then add the soup reheated until piping hot. Mint yoghurt and seeds go in a separate pot. Keep the yoghurt pot cold.",
+      "storage": "Cool within 1 hour. Friday's portions go in the fridge. Freeze Saturday's straight away and move them to the fridge on Friday night. The soup thickens, so add a splash of water when reheating it until piping hot.",
+      "nutrition": {"kcal": 510, "carbs": 55, "fibre": 12, "protein": 31, "satfat": 4},
+      "nutritionNote": "Pierre-Guy's portion before the chicken"
+    },
+    {
+      "slug": "smoky-tomato-pepper-chickpea-soup",
+      "name": "Smoky tomato, roasted pepper and chickpea soup with Manchego and almonds",
+      "type": "Lunch soup",
+      "days": "Sun 6 and Mon 7 Dec (make Sat 5 Dec)",
+      "cuisine": "Spanish",
+      "diet": ["VegetarianDiet", "GlutenFreeDiet", "LowLactoseDiet"],
+      "prep": 2,
+      "cook": 13,
+      "total": 25,
+      "timeNote": "15 min breakdown plus 10 min buffer",
+      "equipment": ["Kettle", "Large saucepan", "Blender"],
+      "ingredients": [
+        "1 × 460g jar roasted red peppers, drained and rinsed",
+        "500g passata",
+        "3 × 400g tins chickpeas, drained",
+        "2 garlic cloves",
+        "1 tsp rapeseed oil",
+        "2 tsp sweet smoked paprika",
+        "1 tsp ground cumin",
+        "700ml low-salt vegetable stock (gluten-free), made with boiling water",
+        "1 tbsp sherry vinegar",
+        "100g Manchego",
+        "40g flaked almonds",
+        "Black pepper"
+      ],
+      "steps": [
+        {"name": "Stock and garlic", "text": "Boil the kettle and make up 700ml of stock. Peel and slice the garlic. This takes 2 minutes.", "min": 2},
+        {"name": "Fry the spices", "text": "Fry the garlic, paprika and cumin in the oil in the saucepan for 1 minute.", "min": 1},
+        {"name": "Everything in the pot", "text": "Add the peppers, passata, chickpeas and stock and bring to the boil. This takes about 3 minutes.", "min": 3},
+        {"name": "Simmer", "text": "Simmer for 4 minutes.", "min": 4},
+        {"name": "Blend", "text": "Blend until smooth, in batches with the blender lid vented, for about 3 minutes. Stir in the sherry vinegar and black pepper.", "min": 3},
+        {"name": "Portion", "text": "Divide into 4 portions. Grate the Manchego and pot it up with the flaked almonds. This takes 2 minutes.", "min": 2}
+      ],
+      "portions": [
+        "Pierre-Guy: about 660g soup, 30g Manchego, 12g almonds",
+        "Mariska: about 440g soup, 20g Manchego, 8g almonds"
+      ],
+      "packing": "Preheat the flask with boiling water, then add the soup reheated until piping hot. Manchego and almonds go in a separate pot.",
+      "storage": "Cool within 1 hour. Sunday's portions go in the fridge. Freeze Monday's straight away and move them to the fridge on Sunday night. Reheat until piping hot.",
+      "nutrition": {"kcal": 525, "carbs": 42, "fibre": 18, "protein": 29, "satfat": 7.5},
+      "nutritionNote": "Pierre-Guy's portion before the chicken"
+    }
+  ]
+}
